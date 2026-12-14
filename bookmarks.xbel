@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :920: for Floccus bookmark sync browser extension -->
+<!--- highestId :921: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1693,6 +1693,9 @@
   </folder>
   <bookmark href="https://muse.ai/" id="911">
     <title>(1) Chat — Muse</title>
+  </bookmark>
+  <bookmark href="https://gemini.google.com/app/download?entry_point=top_bar_desktop_button" id="921">
+    <title>Google Gemini</title>
   </bookmark>
 </folder>
 <folder id="554">
