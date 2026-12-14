@@ -1697,6 +1697,9 @@
   <bookmark href="https://gemini.google.com/app/download?entry_point=top_bar_desktop_button" id="921">
     <title>Google Gemini</title>
   </bookmark>
+  <bookmark href="https://console.cloud.google.com/welcome/new?project=project-c02f070d-0729-4e5e-bf7&amp;supportedpurview=project" id="922">
+    <title>My First Project – Google Cloud 控制台</title>
+  </bookmark>
 </folder>
 <folder id="554">
   <title>熊</title>
@@ -2068,9 +2071,6 @@
   </bookmark>
   <bookmark href="https://robotics-lab-app.vercel.app/#esp32" id="920">
     <title>ESP32 DevKit V1 — Robotics Lab</title>
-  </bookmark>
-  <bookmark href="https://console.cloud.google.com/welcome/new?project=project-c02f070d-0729-4e5e-bf7&amp;supportedpurview=project" id="922">
-    <title>My First Project – Google Cloud 控制台</title>
   </bookmark>
 </folder>
 <folder id="654">
