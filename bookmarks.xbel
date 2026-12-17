@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :923: for Floccus bookmark sync browser extension -->
+<!--- highestId :924: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1776,6 +1776,9 @@
     </bookmark>
     <bookmark href="https://panel.dg5.org/#/traffic" id="923">
       <title>狗狗加速.com</title>
+    </bookmark>
+    <bookmark href="https://www.xn--mes358aby2apfg.site/more" id="924">
+      <title>赔钱机场 - 超便宜低价高速机场</title>
     </bookmark>
   </folder>
   <folder id="558">
