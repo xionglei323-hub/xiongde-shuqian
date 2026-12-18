@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :927: for Floccus bookmark sync browser extension -->
+<!--- highestId :929: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1788,6 +1788,12 @@
     </bookmark>
     <bookmark href="https://666.fastfastfast.buzz/portal" id="927">
       <title>仪表盘 · Flybit</title>
+    </bookmark>
+    <bookmark href="https://jichanghub.net/airports/weitu/" id="928">
+      <title>唯兔云机场怎么样？线路、协议、价格与优缺点（2026 年 12 月）- 机场罗盘</title>
+    </bookmark>
+    <bookmark href="https://jichangmom.mom/" id="929">
+      <title>机场推荐 2026：77 家翻墙机场价格与线路对比 - 机场妈妈</title>
     </bookmark>
   </folder>
   <folder id="558">
