@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :929: for Floccus bookmark sync browser extension -->
+<!--- highestId :931: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1794,6 +1794,12 @@
     </bookmark>
     <bookmark href="https://jichangmom.mom/" id="929">
       <title>机场推荐 2026：77 家翻墙机场价格与线路对比 - 机场妈妈</title>
+    </bookmark>
+    <bookmark href="https://jicc.my/clash/" id="930">
+      <title>JICC - Clash 节点订阅与客户端配置指南 - 2026 规则分流与机场推荐</title>
+    </bookmark>
+    <bookmark href="https://us.oteacc.org/#/login" id="931">
+      <title>OTE Accelerator</title>
     </bookmark>
   </folder>
   <folder id="558">
