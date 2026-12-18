@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :932: for Floccus bookmark sync browser extension -->
+<!--- highestId :933: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1803,6 +1803,9 @@
     </bookmark>
     <bookmark href="https://mail.163.com/js6/main.jsp?sid=FNSCoffLdKKTYFTSRRtHRFIMcgcfSLkP&amp;df=mail163_letter#module=read.ReadModule%7C%7B%22area%22%3A%22normal%22%2C%22isThread%22%3Afalse%2C%22viewType%22%3A%22%22%2C%22id%22%3A%22722%3AxtbC0hoFZWski-qA-AAA3q%22%2C%22fid%22%3A1%7D" id="932">
       <title>(1封未读) 网易邮箱6.0版</title>
+    </bookmark>
+    <bookmark href="https://dog8.hosbbq.com/" id="933">
+      <title>SSRDOG 最新导航页-收藏我回家不迷路</title>
     </bookmark>
   </folder>
   <folder id="558">
