@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :933: for Floccus bookmark sync browser extension -->
+<!--- highestId :934: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1806,6 +1806,9 @@
     </bookmark>
     <bookmark href="https://dog8.hosbbq.com/" id="933">
       <title>SSRDOG 最新导航页-收藏我回家不迷路</title>
+    </bookmark>
+    <bookmark href="https://www.reddit.com/" id="934">
+      <title>Reddit - 全网主阵地</title>
     </bookmark>
   </folder>
   <folder id="558">
