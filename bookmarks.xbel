@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :938: for Floccus bookmark sync browser extension -->
+<!--- highestId :939: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1815,6 +1815,9 @@
     </bookmark>
     <bookmark href="https://shop.pockyt.io/brands/all#/pages/index/index" id="936">
       <title>礼品卡与虚拟卡 | Pockyt Shop</title>
+    </bookmark>
+    <bookmark href="https://accounts.google.com/v3/signin/accountchooser?access_type=online&amp;client_id=272065929956-n5ve23qfj5hidp38jpp5pv0e9vcm70j5.apps.googleusercontent.com&amp;code_challenge=oWPuYRq-hfIovWbpYhvVBfczMGHO6X7VIgjLeSU88U8&amp;code_challenge_method=S256&amp;prompt=select_account&amp;redirect_uri=https%3A%2F%2Fshop.pockyt.io%2Fv1%2Fgc%2Foauth%2Fgoogle%2Fredirect&amp;response_type=code&amp;scope=openid+profile+email&amp;state=GffbhV1rMzYlDeEPSkXFX0SWBoQyhY0SOtF34N1CJFbK07uiWaSFH9lqj2cY8hQm8athj2auQ&amp;dsh=S352731632%3A1798516402406542&amp;o2v=1&amp;service=lso&amp;flowName=GeneralOAuthFlow&amp;opparams=%253F&amp;continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANEu2lGuoeVl4iiiL_Xb-DfxKsqd6qJm1KHSLPPZLgG-ojVHv4gxXTflyWaMPA0WNLApOFKqa0Mpi4C4-tCzNqCx6I6kkBUCdrthCebn662hP7QliSi8SNCR-BpkpcQx2LtiNs0zyRkcuwKtvAHHNREacK73LVhhHhxIxnd6SKxRSLPsKOrb_5vWRauz0O1aaoCtLDBnlZJ27DmyQtr3XVT0O_VqqAEh-yhnsalRcZeqN4Kdu2pi1WAiG8jcb-xjTaSpIy0xdakiyl_Cr5LCwg2klSBxLnLnrA5WXWzTPnJl6QeND71ssyX_9Gt1T2BbSY6Fe0iqEdbZEJ6JRYiO5FrrKsse7ILd2NWyhFJUAtwbgrFHW-kBHwRP0B8ILqktxONadMB96SB7byw_1IzYkYdBed_zit74lx4GR1j3WhLMKk7f8clJL9SpIqwVyY88vDgbOtfysgpq3Nf-uYoOfbJ06orGQ%26flowName%3DGeneralOAuthFlow%26as%3DS352731632%253A1798516402406542%26client_id%3D272065929956-n5ve23qfj5hidp38jpp5pv0e9vcm70j5.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&amp;app_domain=https%3A%2F%2Fshop.pockyt.io" id="939">
+      <title>登录 - Google 账号</title>
     </bookmark>
   </folder>
   <folder id="558">
