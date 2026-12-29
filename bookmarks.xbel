@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :935: for Floccus bookmark sync browser extension -->
+<!--- highestId :936: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -1809,6 +1809,9 @@
     </bookmark>
     <bookmark href="https://www.reddit.com/" id="934">
       <title>Reddit - 全网主阵地</title>
+    </bookmark>
+    <bookmark href="https://shop.pockyt.io/brands/all#/pages/index/index" id="936">
+      <title>礼品卡与虚拟卡 | Pockyt Shop</title>
     </bookmark>
   </folder>
   <folder id="558">
