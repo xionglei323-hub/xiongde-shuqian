@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :940: for Floccus bookmark sync browser extension -->
+<!--- highestId :941: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -2125,6 +2125,9 @@
   </bookmark>
   <folder id="940">
     <title>礼品卡购买</title>
+    <bookmark href="https://www.apple.com/shop/buy-giftcard/giftcard/25-dollars" id="941">
+      <title>Buy $25 Apple Gift Cards - Apple</title>
+    </bookmark>
   </folder>
 </folder>
 <folder id="654">
