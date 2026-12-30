@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :942: for Floccus bookmark sync browser extension -->
+<!--- highestId :943: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>其他</title>
@@ -2022,6 +2022,9 @@
     <title>礼品卡购买</title>
     <bookmark href="https://www.apple.com/shop/buy-giftcard/giftcard/25-dollars" id="941">
       <title>Buy $25 Apple Gift Cards - Apple</title>
+    </bookmark>
+    <bookmark href="https://haoyue.ai/register?redirect=%2Fshop&amp;ref=PORTER" id="943">
+      <title>创建账号 · 皓月Ai充值站</title>
     </bookmark>
   </folder>
   <bookmark href="https://www.vgover.com/zh-tw/news/156202" id="563">
